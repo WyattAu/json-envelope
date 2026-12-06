@@ -1,0 +1,14 @@
+# json-envelope
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [json-envelope](https://docs.rs/json-envelope): v?, 
+
+## Docs
+
+- [json-envelope site](https://json-envelope.wyattau.com/)
+- [Source](https://github.com/WyattAu/json-envelope)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
