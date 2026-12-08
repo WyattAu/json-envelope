@@ -1,10 +1,10 @@
 # json-envelope
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Standard API response envelope for Rust services. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [json-envelope](https://docs.rs/json-envelope): v?, 
+- [json-envelope](https://docs.rs/json-envelope): v0.1.2, Standard API response envelope for Rust services
 
 ## Docs
 
