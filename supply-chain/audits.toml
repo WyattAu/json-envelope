@@ -13,11 +13,26 @@ criteria = "safe-to-deploy"
 version = "0.1.2"
 notes = "fleet serde lock refresh (RS3)"
 
+[[audits.pin-project-lite]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.2.19"
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+
 [[audits.serde]]
 who = "WyattAu <wyatt_au@protonmail.com>"
 criteria = "safe-to-deploy"
 version = "1.0.230"
 notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
 
 [[audits.serde_core]]
 who = "WyattAu <wyatt_au@protonmail.com>"
@@ -29,7 +44,17 @@ notes = "fleet serde lock refresh (RS3)"
 who = "WyattAu <wyatt_au@protonmail.com>"
 criteria = "safe-to-deploy"
 version = "1.0.230"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
 notes = "fleet serde lock refresh (RS3)"
+
+[[audits.serde_json]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.157"
 
 [[audits.serde_json]]
 who = "WyattAu <wyatt_au@protonmail.com>"
